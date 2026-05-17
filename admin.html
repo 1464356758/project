@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>后台管理</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-box">
+
+  <h1>后台管理</h1>
+
+  <input class="input" id="password" placeholder="后台密码">
+
+  <input class="input" id="name" placeholder="名字">
+
+  <input class="input" id="avatar" placeholder="头像链接">
+
+  <input class="input" id="background" placeholder="背景图链接">
+
+  <textarea class="input" id="bio" placeholder="简介"></textarea>
+
+  <textarea class="input" id="cards" placeholder='卡片JSON'></textarea>
+
+  <button class="button" onclick="saveData()">保存数据</button>
+
+  <button class="button" onclick="loadOldData()">读取当前数据</button>
+
+  <div id="result" style="margin-top:20px"></div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

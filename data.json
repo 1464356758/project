@@ -1,0 +1,26 @@
+{
+  "password": "mypage123",
+  "personalInfo": {
+    "name": "冯配强",
+    "avatar": "https://picsum.photos/200",
+    "bio": "欢迎来到我的主页",
+    "background": "https://picsum.photos/1200/800"
+  },
+  "cards": [
+    {
+      "type": "text",
+      "title": "我的介绍",
+      "content": "这里是文字内容"
+    },
+    {
+      "type": "image",
+      "title": "图片卡片",
+      "content": "https://picsum.photos/500/300"
+    },
+    {
+      "type": "video",
+      "title": "B站视频",
+      "content": "https://www.bilibili.com/video/BV1xx411c7mD"
+    }
+  ]
+}
